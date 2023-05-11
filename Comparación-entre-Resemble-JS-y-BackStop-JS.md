@@ -1,1 +1,14 @@
-Welcome to the MISW4103-VRT wiki!
+Se presenta la comparación entre los frameworks  Cypress y Kraken
+
+Ventajas | Desventajas
+-- | --
+|**Resemble JS** |
+ |  
+ | 
+ | 
+ |  
+**BackStop JS** | 
+ | 
+ | 
+ | 
+ |
