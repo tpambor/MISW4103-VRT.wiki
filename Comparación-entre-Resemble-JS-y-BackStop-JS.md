@@ -6,7 +6,7 @@ Ventajas | Desventajas
  |  
  | 
  | 
- |  
+-- |  --
 |**BackStop JS** | 
  | 
  | 
