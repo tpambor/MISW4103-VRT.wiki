@@ -1,12 +1,8 @@
-Se presenta la comparación entre los frameworks  Cypress y Kraken
+Se presenta la comparación entre Resemble JS y BackStop JS
 
 Ventajas | Desventajas
 -- | --
 |**Resemble JS** |
- |  
- | 
- | 
--- |  --
 |**BackStop JS** | 
  | 
  | 
