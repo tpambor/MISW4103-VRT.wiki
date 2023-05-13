@@ -9,6 +9,6 @@ Se presenta la comparación entre Resemble JS y BackStop JS
 |             | Permite trabajar en diferentes entornos como navegadores web o archivos locales  | Solo trabaja con entornos basados en lenguaje JavaScript |
 | **BackStop JS** | Al igual que Resemble JS es una herramienta Open Source  | |
 |             | Los reportes son generados en formato HTML automáticamente | Algunas pruebas de interacción deben realizarse de forma manual|
-|             | La documentación del reporte es clara    | Requiere una URL para hacer la comparación, lo que dificulta el uso de archivos locales  |
+|             | La documentación del reporte es clara    |   |
 |             | Fácil instalación y configuración de librerías y herramientas   | Requiere una URL para hacer la comparación, lo que dificulta el uso de archivos locales  |
 
